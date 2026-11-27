@@ -24,12 +24,14 @@ view.renderCart(myCart);
 
 // removendo uma unidade da lamborghini (de 3 para 2)
 cartService.removeItem(myCart, item2);
-view.say.info('\n  ➖ removida 1 unidade de hotwheels lamborghini');
+console.log();
+view.say.info('➖ removida 1 unidade de hotwheels lamborghini');
 view.renderCart(myCart);
 
 // salvando a ferrari para depois
 wishlistService.saveForLater(myCart, myWishlist, item1);
-view.say.info('\n  💖 hotwheels ferrari foi para a lista de desejos');
+console.log();
+view.say.info('💖 hotwheels ferrari foi para a lista de desejos');
 view.renderCart(myCart);
 view.renderWishlist(myWishlist);
 
