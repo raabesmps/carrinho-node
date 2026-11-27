@@ -11,7 +11,7 @@ import * as view from './views/terminal.js';
 const myCart = [];
 const myWishlist = [];
 
-console.log(view.paint('bold', '\nBem-vinda(o) ao seu carrinho! 🛒'));
+console.log(view.paint('bold', '\nBoas-vindas ao seu carrinho! 🛒'));
 
 // criando dois itens
 const item1 = createItem('hotwheels ferrari', 20.99, 1);
